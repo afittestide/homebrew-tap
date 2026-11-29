@@ -5,23 +5,23 @@
 class Asimi < Formula
   desc "AI-powered CLI assistant with container support - safe, opinionated coding agent"
   homepage "https://github.com/afittestide/asimi"
-  version "0.17.1"
+  version "0.18.0"
   license "MIT"
 
   depends_on "podman" => :optional
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/afittestide/asimi/releases/download/v0.17.1/asimi_0.17.1_darwin_amd64.tar.gz"
-      sha256 "c76dcf8aaf6c67504ba8634b8dfe8d935eb4122c721a8e10c888f9f3e52a8753"
+      url "https://github.com/afittestide/asimi/releases/download/v0.18.0/asimi_0.18.0_darwin_amd64.tar.gz"
+      sha256 "9c39abb2d3b4b16ea532122c570ec9e37308b6b51897e5d5f7fb833e89a7e6f4"
 
       define_method(:install) do
         bin.install "asimi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/afittestide/asimi/releases/download/v0.17.1/asimi_0.17.1_darwin_arm64.tar.gz"
-      sha256 "08367399a1ca1c7028453f43cff0e31dec0c85942dd1a6f55c118506e29c0c1c"
+      url "https://github.com/afittestide/asimi/releases/download/v0.18.0/asimi_0.18.0_darwin_arm64.tar.gz"
+      sha256 "44eae2ad88ca7f58da05b323bf97858ee0d970bb7edc0d0a4587cc596a0186d2"
 
       define_method(:install) do
         bin.install "asimi"
@@ -31,15 +31,15 @@ class Asimi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/afittestide/asimi/releases/download/v0.17.1/asimi_0.17.1_linux_amd64.tar.gz"
-      sha256 "4fdf0d7fbc8c46e872471aa4b57b1e50b4230e07861cad80582d0834ae0f424a"
+      url "https://github.com/afittestide/asimi/releases/download/v0.18.0/asimi_0.18.0_linux_amd64.tar.gz"
+      sha256 "afc7f11111e2e2767a4b0d12886fa195586e0a08e76d9a33542d2e92155b803c"
       define_method(:install) do
         bin.install "asimi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/afittestide/asimi/releases/download/v0.17.1/asimi_0.17.1_linux_arm64.tar.gz"
-      sha256 "cc0371581748dfead26edeb8e555b1cd3970e6b8c0cc500597c493b0ded4178d"
+      url "https://github.com/afittestide/asimi/releases/download/v0.18.0/asimi_0.18.0_linux_arm64.tar.gz"
+      sha256 "b679d05d4a8aea5b5897ded7d78959ada47b34edd02fa2a92456132d83b18f12"
       define_method(:install) do
         bin.install "asimi"
       end
